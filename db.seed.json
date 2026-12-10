@@ -1,0 +1,173 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nome": "Juliana Mendes",
+      "email": "juliana@example.com",
+      "password": "$2a$10$aqx4./G7mHliJ61DvPIOp.bmvjm7Sf7yWOuQm2hWEAXyd1KLWZY6G"
+    },
+    {
+      "id": 2,
+      "nome": "Ana Costa",
+      "email": "ana@example.com",
+      "password": "$2a$10$7JN5tO8llpjLxsW2FfT.mePXYps0deR2R8wHYYMf3lpU.ATOcNy3y"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Cerâmica Floral Escandinavo",
+      "identificador": "cerâmica-floral",
+      "imagem": "img/products/cermica-floral-escandinavo.webp"
+    },
+    {
+      "id": 2,
+      "nome": "Grafite Espressione",
+      "identificador": "grafite-espressione",
+      "imagem": "img/products/grafite-espressione.webp"
+    },
+    {
+      "id": 3,
+      "nome": "Concha do Mar",
+      "identificador": "cocha-do-mar",
+      "imagem": "img/products/concha-do-mar.avif"
+    },
+    {
+      "id": 4,
+      "nome": "Folhas Douradas",
+      "identificador": "folhas-douradas",
+      "imagem": "img/products/folhas-douradas.jpg"
+    },
+    {
+      "id": 5,
+      "nome": "Sardinha Coral",
+      "identificador": "sardinha-coral",
+      "imagem": "img/products/sardinha-coral.webp"
+    },
+    {
+      "id": 6,
+      "nome": "Folha Banana",
+      "identificador": "folha-banana",
+      "imagem": "img/products/folha-banana.webp"
+    },
+    {
+       "id": 7,
+      "nome": " Bowl Oriental",
+      "identificador": "bule-jardim",
+      "imagem": "img/products/bowl.oriental.webp"
+    },
+        {
+           "id": 8,
+      "nome": "Chá Floral",
+      "identificador": "bule-jardim",
+      "imagem": "img/produts/chá-floral.jpg" 
+        }
+  ],
+  "produtos": [
+   {
+    "produtos": [
+      {
+        "id": 1,
+        "nome": "Cerâmica Floral Escandinavo",
+        "descricaoCurta": "Ideal para plantas, flores, folhagens ou uso decorativo independente, é uma peça versátil que traz frescor visual e acolhimento para ambientes como salas, cozinhas, escritórios ou jardins internos.",
+        "descricaoLonga": "Com estampa floral inspirada na estética escandinava, este vaso em cerâmica combina formas orgânicas, cores suaves e um toque contemporâneo para transformar pequenos espaços com charme e originalidade.",
+        "preco": 189,
+        "ativo": true,
+        "imagem": "img/products/cermica-floral-escandinavo.webp"
+      },
+      {
+         "id": 2,
+      "nome": "Grafite Espressione",
+      "descricaoCurta": "Vaso de cerâmica sofisticado, com design moderno e acabamento elegante, perfeito para valorizar sua decoração.",
+      "descricaoLonga": "Vaso de cerâmica com design moderno e acabamento sofisticado. Ideal para plantas de folhagem, trazendo elegância, durabilidade e charme à decoração de qualquer ambiente.",
+      "preco": 89,
+      "ativo": true,
+      "imagem": "img/products/grafite-espressione.webp"
+      },
+      {
+        "id": 3,
+        "nome": "Concha do Mar",
+        "descricaoCurta": "Peça sofisticada com acabamento branco areia e interior azul-turquesa brilhante.",
+        "descrcaoLonga": "Combina textura natural e brilho turquesa em um design elegante que valoriza qualquer ambiente.",
+        "preco": 79,
+        "ativo": true,
+        "imagem": "img/products/concha-do-mar.avif"
+      },
+      {
+        "id": 4,
+        "nome": "Folhas Douradas",
+        "descricaoCurta": "Vaso de cerâmica em tom marfim, com detalhes em relevo de folhas e acabamento delicado. Ideal para uma decoração elegante.",
+        "descricaoLonga": "Peça sofisticada com design inspirado na natureza, textura em relevo e acabamento delicado. Perfeita para decorar mesas, estantes e aparadores.",
+        "preco": 149,
+        "ativo": true,
+        "imagem": "img/products/folhas-douradas.jpg"
+      },
+      {
+        "id": 5,
+        "nome": "Sardinha Coral",
+        "descricaoCurta": "Cerâmica com design coral, trazendo charme e elegância à decoração.",
+        "descricaoLonga": "Esta peça exclusiva une a beleza da cerâmica com um design moderno inspirado nas cores vibrantes do coral, trazendo um toque natural e elegante para sua casa",
+        "preco": 96,
+        "ativo": true,
+        "imagem": "img/products/sardinha-coral.webp"
+      },
+      {
+        "id": 6,
+      "nome": "Folha Banana",
+      "descricaoCurta": "Prato decorativo em formato de folha de banana verde, ideal para uma decoração elegante e charmosa.",
+      "descricaoLonga": "Com design inspirado na natureza, o Prato Leaf combina sofisticação e funcionalidade. Perfeito para decorar ambientes ou deixar sua mesa posta ainda mais especial.",
+      "preco": 119,
+      "ativo": true,
+      "imagem": "img/products/folha-banana.webp"
+      },
+      {
+        "id": 7,
+        "nome":" Bowl Oriental",
+        "descricaoCurta": "Tigela de cerâmica artesanal com inspiração oriental, ideal para servir pequenas porções com elegância.",
+        "descricaoLonga": "Peça sofisticada que combina beleza e funcionalidade. Perfeita para servir molhos, petiscos, acompanhamentos e sobremesas, trazendo charme e delicadeza à mesa posta.",
+        "preco": 39,
+        "ativo": true,
+        "imagem": "img/products/bowl.oriental.webp"
+      },
+      {
+        "id": 8,
+        "nome": "Chá Floral",
+        "descricaoCurta": "Conjunto de chá em cerâmica com estampa floral azul, trazendo charme e delicadeza para seus momentos especiais.",
+        "descricaoLonga": "Conjunto artesanal de inspiração oriental, composto por bule e xícaras com delicada estampa floral azul. Ideal para servir chá com elegância e transformar momentos simples em experiências especiais.",
+        "preco": 289,
+        "ativo": true,
+        "imagem": "img/produts/chá-floral.jpg"
+      }
+    ]
+  }
+  ],
+  "avaliacoes": [
+    {
+      "id": 1,
+      "produtoId": 2,
+      "userId": 1,
+      "nomeAutor": "Juliana Mendes",
+      "nota": 9.5,
+      "comentario": "",
+      "criadoEm": "2026-11-08T14:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "produtoId": 2,
+      "userId": 2,
+      "nomeAutor": "Ana Costa",
+      "nota": 10,
+      "comentario": "",
+      "criadoEm": "2026-11-07T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "produtoId": 1,
+      "userId": 1,
+      "nomeAutor": "Juliana Mendes",
+      "nota": 9.5,
+      "comentario": "",
+      "criadoEm": "2026-11-06T12:00:00.000Z"
+    }
+  ]
+}
